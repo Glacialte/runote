@@ -71,4 +71,4 @@ group :test do
 end
 
 gem "rubocop", "~> 1.81", groups: [ :development, :test ]
-gem "rubocop-rails", "~> 2.33", groups: [ :development, :test ]
+gem "rubocop-rails", "~> 2.34", groups: [ :development, :test ]
